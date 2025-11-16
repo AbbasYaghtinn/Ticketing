@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Ticketing.ApiService/Ticketing.ApiService.csproj" />
+  <Project Path="Ticketing.AppHost/Ticketing.AppHost.csproj" />
+  <Project Path="Ticketing.ServiceDefaults/Ticketing.ServiceDefaults.csproj" />
+  <Project Path="Ticketing.Tests/Ticketing.Tests.csproj" />
+  <Project Path="Ticketing.Web/Ticketing.Web.csproj" />
+</Solution>
